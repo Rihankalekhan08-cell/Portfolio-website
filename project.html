@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+             background: linear-gradient(135deg,
+                #f8faff, #a8ceff, #304ffe);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Heading animation */
+        .head {
+            font-size: 30px;
+            margin-bottom: 15px;
+            animation: fadeDown 1s ease;
+            color: aliceblue;
+        }
+        h2{
+            color:#304ffe
+        }
+
+        p {
+            animation: fadeIn 1.5s ease;
+        }
+
+        /* Container */
+        .container {
+            display: flex;
+            flex-direction: row;
+            text-align: center;
+            justify-content: space-around;
+            border-radius: 10px;
+            background-color: rgb(92, 137, 204);
+            padding: 30px;
+            margin-top: 100px;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        /* Card animation */
+        .box {
+            background-color: #d0e5ff;
+            width: 200px;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 5px 5px 5px #7192e4;
+
+            opacity: 0;
+            animation: slideUp 1s ease forwards;
+
+            transition: transform 0.4s,
+                        box-shadow 0.4s;
+        }
+        
+
+        /* Different animation delays */
+        .box:nth-child(1) {
+            animation-delay: 0.3s;
+        }
+
+        .box:nth-child(2) {
+            animation-delay: 0.6s;
+        }
+
+        .box:nth-child(3) {
+            animation-delay: 0.9s;
+        }
+
+        /* Hover animation */
+        .box:hover {
+            transform: translateY(-15px) scale(1.05);
+           
+            
+        }
+
+        /* Button animation */
+        button {
+            background-color: #304ffe;
+            color: white;
+            padding: 10px;
+            width: 100px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button a{
+            color: white;
+             text-decoration: none;
+        }
+
+        button:hover {
+            background-color: #142bb5;
+            transform: scale(1.15);
+            box-shadow: 0 5px 15px #304ffe;
+        }
+
+        button:active {
+            transform: scale(0.9);
+        }
+
+        /* Keyframes */
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(80px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Mobile responsive */
+        @media(max-width: 600px) {
+            .container {
+                margin-top: 40px;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+                opacity: 1 !important;
+            }
+        }
+        span{
+            color: #304ffe;
+        }
+        .btn{
+            border-radius: 20px;
+            padding: 10px;
+            background-color: #304ffe;
+            color: white;
+            font-size: 20px;
+            width: 150px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 class="head">MY <span>Projects</span></h1>
+
+    <p>Select a project to view</p>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Portfolio</h2>
+            <p>
+                Personal Portfolio <br>
+                to connect with <br>
+                you personally
+            </p>
+            <button>Choose</button>
+        </div>
+
+        <div class="box">
+            <h2>College</h2>
+            <p>
+                Your college data <br>
+                safe and secure
+            </p>
+            <br>
+            <button>Choose</button>
+        </div>
+
+        <div class="box">
+            <h2>Resume</h2>
+            <p>
+                Resume Builder <br>
+                to create your resume
+            </p>
+            <button ><a href="resume.html">Choose</a></button>
+        </div>
+
+    </div>
+    <br>
+    <br>
+    <div>
+        <button class="btn" ><a href="index.html">Back</a> ⬅</button>
+    </div>
+    
+
+</body>
+</html>-

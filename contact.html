@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,
+        #f8faff, #a8ceff, #304ffe);
+    min-height: 100vh;
+    padding: 25px 15px;
+    overflow-x: hidden;
+}
+
+/* Heading */
+
+.head {
+    text-align: center;
+    font-size: 32px;
+    color: aliceblue;
+    margin-bottom: 10px;
+    animation: fadeDown 1s ease;
+}
+
+.head span {
+    color: #304ffe;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 35px;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Main container */
+
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 25px;
+    background: rgb(92, 137, 204);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: slideUp 1s ease;
+}
+
+/* Contact information */
+
+.contact-info {
+    flex: 1;
+    background: #d0e5ff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.contact-info h2 {
+    color: #304ffe;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.info-item i {
+    font-size: 22px;
+    color: #304ffe;
+    width: 30px;
+}
+
+.info-item p {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Social media */
+
+.social {
+    margin-top: 35px;
+}
+
+.social h3 {
+    color: #304ffe;
+    margin-bottom: 15px;
+}
+
+.social a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: #304ffe;
+    color: white;
+    border-radius: 50%;
+    margin: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    background: #142bb5;
+    transform: translateY(-7px);
+}
+
+/* Contact form */
+
+.contact-form {
+    flex: 1.3;
+    background: #d0e5ff;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.contact-form h2 {
+    text-align: center;
+    color: #304ffe;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    margin-bottom: 17px;
+}
+
+.input-box label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #142bb5;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid transparent;
+    outline: none;
+    border-radius: 10px;
+    background: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-box textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-color: #304ffe;
+    box-shadow: 0 0 8px #a8ceff;
+}
+
+/* Submit button */
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #304ffe;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #142bb5;
+    transform: scale(1.04);
+    box-shadow: 0 5px 15px #304ffe;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Back button */
+
+.back {
+    display: block;
+    width: 150px;
+    margin: 25px auto;
+    border-radius: 20px;
+}
+
+/* Animations */
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+        padding: 15px;
+        margin-top: 25px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+    .head {
+        font-size: 27px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    body {
+        padding: 18px 10px;
+    }
+
+    .head {
+        font-size: 24px;
+    }
+
+    .info-item {
+        gap: 10px;
+    }
+
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+button a{
+    color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 class="head">CONTACT <span>US</span></h1>
+
+<p class="subtitle">
+    Have any questions? Feel free to contact us!
+</p>
+
+<div class="container">
+
+    <!-- Contact Information -->
+
+    <div class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <p>
+            We would love to hear from you.
+            Send us a message anytime!
+        </p>
+
+        <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <p>klebca@gamil.com</p>
+        </div>
+
+        <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <p>+91 XXXXXX2617</p>
+        </div>
+
+        <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Your City, India</p>
+        </div>
+
+        <!-- Social Media -->
+
+        <div class="social">
+
+            <h3>Follow Us</h3>
+
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- Contact Form -->
+
+    <div class="contact-form">
+
+        <h2>Send Message</h2>
+
+        <form id="contactForm">
+
+            <div class="input-box">
+                <label>Your Name</label>
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name"
+                       required>
+            </div>
+
+            <div class="input-box">
+                <label>Your Email</label>
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email"
+                       required>
+            </div>
+
+            <div class="input-box">
+                <label>Subject</label>
+                <input type="text"
+                       id="subject"
+                       placeholder="Enter subject"
+                       required>
+            </div>
+
+            <div class="input-box">
+                <label>Your Message</label>
+                <textarea id="message"
+                          placeholder="Write your message..."
+                          required></textarea>
+            </div>
+
+            <button type="submit">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<button class="back" onclick="history.back()"><a href="index.html">Back</a>
+    <i class="fa-solid fa-arrow-left"></i>
+
+</button>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    // Replace with your actual email address
+    const receiver = "yourmail@gmail.com";
+
+    const body =
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n\n" +
+        "Message:\n" + message;
+
+    const mailto =
+        "mailto:" + receiver +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+    window.location.href = mailto;
+
+});
+
+</script>
+
+</body>
+</html>

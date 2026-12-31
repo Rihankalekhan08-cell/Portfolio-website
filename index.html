@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ashraf | My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg,
+                #f8faff, #a8ceff, #304ffe);
+            color: #172554;
+            min-height: 100vh;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+
+            background: rgba(255,255,255,0.4);
+            backdrop-filter: blur(15px);
+
+            border: 1px solid rgba(255,255,255,0.5);
+            border-radius: 20px;
+
+            margin: 20px;
+            box-shadow: 0 5px 20px #789bdf40;
+
+            animation: fadeDown 0.8s ease;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 25px;
+            font-weight: 700;
+            color: #172554;
+        }
+
+        .logo span {
+            color: #2457f5;
+        }
+
+        /* Navigation Links */
+        nav a {
+            text-decoration: none;
+            color: #172554;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #2457f5;
+        }
+
+        /* Home Section */
+        .home {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .home h3 {
+            color: #2457f5;
+            font-size: 20px;
+            margin-bottom: 15px;
+            animation: fadeUp 0.8s ease;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            animation: fadeUp 1s ease;
+        }
+
+        .home h1 span {
+            color: #2457f5;
+        }
+
+        .home p {
+            color: #334155;
+            font-size: 16px;
+            margin-bottom: 25px;
+            animation: fadeUp 1.2s ease;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: #2457f5;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin: 8px;
+            transition: 0.4s;
+        }
+
+        .btn:hover {
+            background: #172554;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px #2457f580;
+        }
+
+        /* Social Icons */
+        .social {
+            margin-top: 30px;
+        }
+
+        .social a {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 45px;
+            height: 45px;
+            margin: 8px;
+
+            background: rgba(255,255,255,0.5);
+            color: #2457f5;
+
+            border: 1px solid white;
+            border-radius: 50%;
+
+            text-decoration: none;
+            font-size: 20px;
+
+            transition: 0.4s;
+        }
+
+        .social a:hover {
+            background: #2457f5;
+            color: white;
+            transform: translateY(-7px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #172554;
+            font-size: 13px;
+        }
+
+        /* Animations */
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Mobile Responsive */
+        @media(max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 12px;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+
+            .home h3 {
+                font-size: 17px;
+            }
+
+            .home p {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+
+        <div class="logo">
+            My<span>Portfolio.</span>
+        </div>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="project.html">Project</a>
+            <a href="contact.html">Contact</a>
+            <a href="profile.html">Profile</a>
+        </div>
+
+    </nav>
+
+    <!-- Home Section -->
+    <section class="home">
+
+        <h3>WELCOME TO MY PORTFOLIO</h3>
+
+        <h1>Hello, I'm <span>Ashraf</span></h1>
+
+        <h3>Aspiring Software Developer</h3>
+
+        <p>
+            I am a BCA student passionate about web development,
+            programming and technology.
+
+            I love creating modern, creative and responsive websites.
+        </p>
+
+        <!-- Buttons -->
+        <div>
+
+            <a href="project.html" class="btn">
+                <i class="fa-solid fa-code"></i>
+                My Projects
+            </a>
+
+            <a href="contact.html" class="btn">
+                <i class="fa-solid fa-envelope"></i>
+                Contact Me
+            </a>
+
+             <a href="skills.html" class="btn">
+                <i class="fa-solid fa-envelope"></i>
+                Skills
+            </a>
+
+             <a href="project.html" class="btn">
+                <i class="fa-solid fa-envelope"></i>
+                Project
+            </a>
+
+
+        </div>
+
+        <!-- Social Media -->
+        <div class="social">
+
+            <a href="#" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="#" title="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:yourmail@example.com" title="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        © 2026 Ashraf | Built with HTML & CSS
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashraf | Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,
+        #f8faff, #a8ceff, #304ffe);
+    color: #172554;
+    min-height: 100vh;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    margin: 20px;
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #2457f5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172554;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* Profile */
+.profile {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 45px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.4);
+    border: 1px solid white;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #4b75bd30;
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px #2457f550;
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.profile h1 span {
+    color: #2457f5;
+}
+
+.profile h3 {
+    color: #2457f5;
+    margin-bottom: 15px;
+}
+
+.profile p {
+    color: #475569;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Information Cards */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.card {
+    width: 190px;
+    padding: 20px;
+    background: rgba(255,255,255,0.55);
+    border: 1px solid white;
+    border-radius: 15px;
+}
+
+.card i {
+    font-size: 25px;
+    color: #2457f5;
+    margin-bottom: 12px;
+}
+
+.card h4 {
+    margin-bottom: 7px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #2457f5;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #172554;
+    transform: translateY(-3px);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .profile {
+        margin: 25px 15px;
+    }
+
+    .profile h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">My<span>Portfolio.</span></div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="index.html#profile">Profile</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#project">Project</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#about">About</a>
+    </div>
+</nav>
+
+<!-- Profile Section -->
+<section class="profile">
+
+    <img src="profile.jpg" alt="Ashraf Profile Photo">
+
+    <h1>Hello, I'm <span>Ashraf</span></h1>
+
+    <h3>BCA Student | Aspiring Software Developer</h3>
+
+    <p>
+        I am a BCA student passionate about technology,
+        software development and web designing.
+        I enjoy learning new skills and building
+        creative and modern websites.
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+            <i class="fa-solid fa-user-graduate"></i>
+            <h4>Education</h4>
+            <p>BCA Student</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-building-columns"></i>
+            <h4>College</h4>
+            <p>KLE SCP Mahalingpur</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h4>Location</h4>
+            <p>Mudalagi</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-code"></i>
+            <h4>Career Goal</h4>
+            <p>Software Engineer</p>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="btn">
+        <i class="fa-solid fa-house"></i>
+        Back to Home
+    </a>
+     <a href="skills.html" class="btn">
+                <i class="fa-solid fa-envelope"></i>
+                Contact Me
+            </a>
+
+</section>
+
+<footer>
+    © 2026 Ashraf Kitturkar | My Portfolio
+</footer>
+
+
+</body>
+</html>
